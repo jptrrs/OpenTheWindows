@@ -1,50 +1,50 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
   <!--ui-->
-  <ClosedWindow>Fermé</ClosedWindow>
-  <EmergencyClosed>Fermé en urgence</EmergencyClosed>
-  <butVenting>, mais ventile.</butVenting>
-  <notVenting>Scellé</notVenting>
-  <Facing>Orienté vers {0}.</Facing>
-  <LandscapeToThe>Paysage à la {0}</LandscapeToThe>
-  <cantDetermineSides>Impossible de déterminer quel côté est l'extérieur.</cantDetermineSides>
-  <ManualCommandNote>Un colon viendra effectuer la tâche.</ManualCommandNote>
-  <CommandDesignateOpenCloseWindowLabel>Désigner Ouvrir / Fermer</CommandDesignateOpenCloseWindowLabel>
-  <CommandDesignateOpenCloseWindowDesc>Désignez cette fenêtre pour qu'elle soit ouverte ou fermée.</CommandDesignateOpenCloseWindowDesc>
+  <ClosedWindow>Fermée</ClosedWindow>
+  <EmergencyClosed>Fermée par l'alerte</EmergencyClosed>
+  <butVenting>, mais aérée.</butVenting>
+  <notVenting>Étanche</notVenting>
+  <Facing>Orientée vers {0}.</Facing>
+  <LandscapeToThe>Paysage vers {0}</LandscapeToThe>
+  <cantDetermineSides>Impossible de déterminer quel côté donne sur l'extérieur.</cantDetermineSides>
+  <ManualCommandNote>Un colon viendra s'en charger.</ManualCommandNote>
+  <CommandDesignateOpenCloseWindowLabel>Ouvrir ou fermer</CommandDesignateOpenCloseWindowLabel>
+  <CommandDesignateOpenCloseWindowDesc>Désigner cette fenêtre pour qu'on l'ouvre ou la ferme.</CommandDesignateOpenCloseWindowDesc>
   <CommandOpenCloseWindowLightLabel>Autoriser la lumière</CommandOpenCloseWindowLightLabel>
-  <CommandOpenCloseWindowLightDesc>Permettre à la lumière de passer ou non à travers la fenêtre.</CommandOpenCloseWindowLightDesc>
-  <CommandOpenCloseWindowVentLabel>Autoriser l'air</CommandOpenCloseWindowVentLabel>
-  <CommandOpenCloseWindowVentDesc>Laissez ou bloquez l'air à travers la fenêtre.</CommandOpenCloseWindowVentDesc>
-  <CommandAutoVentilation>Ventilation automatique</CommandAutoVentilation>
-  <CommandAutoVentilationDesc>Marquez la fenêtre pour l'ouverture ou la fermeture lorsque la température ambiante devient inconfortable.</CommandAutoVentilationDesc>
-  <DisabledForAutoVentilation>Following automatic ventilation parameters.</DisabledForAutoVentilation>
-  <TrackingTemperature>Suivi de la température.</TrackingTemperature>
-  <WaitingTemperatureNormalization>En attente de l'égalisation de la température.</WaitingTemperatureNormalization>
-  <CantTrackTemperature>La pièce adjacente est sans toit, ne peut pas suivre la température.</CantTrackTemperature>
-  <CommandCloseOnEmergency>Fermer en cas d'urgence</CommandCloseOnEmergency>
-  <CommandCloseOnEmergencyDesc>Marquer la fenêtre à fermer lorsque l'alarme d'urgence est activée.</CommandCloseOnEmergencyDesc>
-  <DisabledByEmergency>Fonctionnement normal désactivé en cas d'urgence.</DisabledByEmergency>
-  <NaturalLightMap>Montrez la lumière naturelle.</NaturalLightMap>
+  <CommandOpenCloseWindowLightDesc>Laisser passer ou bloquer la lumière à travers la fenêtre.</CommandOpenCloseWindowLightDesc>
+  <CommandOpenCloseWindowVentLabel>Aérer</CommandOpenCloseWindowVentLabel>
+  <CommandOpenCloseWindowVentDesc>Laisser passer ou bloquer l'air à travers la fenêtre.</CommandOpenCloseWindowVentDesc>
+  <CommandAutoVentilation>Aération automatique</CommandAutoVentilation>
+  <CommandAutoVentilationDesc>Ouvrir ou fermer la fenêtre quand la température de la pièce devient inconfortable.</CommandAutoVentilationDesc>
+  <DisabledForAutoVentilation>Suit les réglages de l'aération automatique.</DisabledForAutoVentilation>
+  <TrackingTemperature>Surveille la température.</TrackingTemperature>
+  <WaitingTemperatureNormalization>Attend que la température s'équilibre.</WaitingTemperatureNormalization>
+  <CantTrackTemperature>La pièce voisine n'a pas de toit : impossible de surveiller la température.</CantTrackTemperature>
+  <CommandCloseOnEmergency>Fermer en cas d'alerte</CommandCloseOnEmergency>
+  <CommandCloseOnEmergencyDesc>Fermer la fenêtre quand l'alarme d'urgence est déclenchée.</CommandCloseOnEmergencyDesc>
+  <DisabledByEmergency>Fonctionnement normal suspendu pendant l'alerte.</DisabledByEmergency>
+  <NaturalLightMap>Afficher la lumière naturelle.</NaturalLightMap>
   
   <!--settings-->
   <OpenTheWindows>Open The Windows!</OpenTheWindows>
-  <IndoorsNoNaturalLightPenalty>Le besoin en plein air augmente plus vite</IndoorsNoNaturalLightPenalty>
-  <IndoorsNoNaturalLightPenaltyDesc>Multiplie la dégradation du besoin de plein air lorsque le pion est à l'intérieur mais pas sous une fenêtre.</IndoorsNoNaturalLightPenaltyDesc>
-  <LightTransmission>Transmission de la lumière à travers les fenêtres</LightTransmission>
-  <LightTransmissionIncludesRoofs>y compris les plafonniers</LightTransmissionIncludesRoofs>
-  <LightTransmissionDesc>Quantité de lumière extérieure qui parvient à traverser le verre et les cadres. Les valeurs réelles sont d'environ 90%.</LightTransmissionDesc>
+  <IndoorsNoNaturalLightPenalty>Accélération du besoin d'extérieur</IndoorsNoNaturalLightPenalty>
+  <IndoorsNoNaturalLightPenaltyDesc>Multiplie la baisse du besoin d'extérieur quand le colon est à l'intérieur sans être sous une fenêtre.</IndoorsNoNaturalLightPenaltyDesc>
+  <LightTransmission>Lumière transmise par les fenêtres</LightTransmission>
+  <LightTransmissionIncludesRoofs>y compris les appareils au plafond</LightTransmissionIncludesRoofs>
+  <LightTransmissionDesc>Part de la lumière extérieure qui traverse le verre et les montants. Dans la réalité, elle est d'environ 90 %.</LightTransmissionDesc>
   <ComfortableTemperature>Plage de température confortable (°C)</ComfortableTemperature>
-  <ComfortableTemperatureDesc>La plage de température souhaitée pour la fonction de ventilation automatique. La valeur par défaut est ce que le jeu considère comme la zone de confort humain.</ComfortableTemperatureDesc>
-  <BeautySensitivityReduction>Réduction de la sensibilité beauté</BeautySensitivityReduction>
-  <BeautySensitivityReductionDesc>Réduit la sensibilité des pions à la beauté pour compenser la quantité ajoutée par "La nature est belle" et capturée par les fenêtres.</BeautySensitivityReductionDesc>
-  <BeautyFromBuildings>Ajouter la beauté des bâtiments lors du calcul de la vue d'une fenêtre.</BeautyFromBuildings>
-  <BeautyFromBuildingsDesc>Si coché, la beauté des bâtiments en vue (y compris les sculptures) sera également ajoutée à la statistique de beauté de la fenêtre, aux côtés des plantes et d'autres objets.</BeautyFromBuildingsDesc>
-  <LinkOptionsLabel>Ajustez les graphismes des murs</LinkOptionsLabel>
-  <RequiresRestart>nécessite un redémarrage</RequiresRestart>
-  <LinkWindowsAndWalls>Lien avec les fenêtres</LinkWindowsAndWalls>
-  <LinkVentsAndWalls>Lien avec les évents &amp; rafraichissuers</LinkVentsAndWalls>
-  <LinkFridgesAndWalls>Lien avec les évents, rafraichisseurs &amp; réfrigérateurs</LinkFridgesAndWalls>
-  <AlarmOptionsLabel>&lt;i&gt;Better Pawn Control&lt;/i&gt; intégration</AlarmOptionsLabel>
-  <AlarmReactDefault>La fenêtre se ferme en cas d'urgence par défaut</AlarmReactDefault>
+  <ComfortableTemperatureDesc>Plage de température visée par l'aération automatique. Par défaut, celle que le jeu considère comme confortable pour un humain.</ComfortableTemperatureDesc>
+  <BeautySensitivityReduction>Réduction de la sensibilité à la beauté</BeautySensitivityReduction>
+  <BeautySensitivityReductionDesc>Atténue la sensibilité des colons à la beauté, pour compenser celle qu'ajoute « Nature is Beautiful » et que captent les fenêtres.</BeautySensitivityReductionDesc>
+  <BeautyFromBuildings>Compter la beauté des bâtiments dans la vue d'une fenêtre.</BeautyFromBuildings>
+  <BeautyFromBuildingsDesc>Si la case est cochée, la beauté des bâtiments visibles (sculptures comprises) s'ajoute aussi à la beauté de la fenêtre, avec celle des plantes et des autres objets.</BeautyFromBuildingsDesc>
+  <LinkOptionsLabel>Ajuster le dessin des murs</LinkOptionsLabel>
+  <RequiresRestart>redémarrage nécessaire</RequiresRestart>
+  <LinkWindowsAndWalls>Raccorder aux fenêtres</LinkWindowsAndWalls>
+  <LinkVentsAndWalls>Raccorder aux ventilations et climatiseurs</LinkVentsAndWalls>
+  <LinkFridgesAndWalls>Raccorder aux ventilations, climatiseurs et réfrigérateurs</LinkFridgesAndWalls>
+  <AlarmOptionsLabel>Intégration de &lt;i&gt;Better Pawn Control&lt;/i&gt;</AlarmOptionsLabel>
+  <AlarmReactDefault>Les fenêtres se ferment en cas d'alerte par défaut</AlarmReactDefault>
   
 </LanguageData>

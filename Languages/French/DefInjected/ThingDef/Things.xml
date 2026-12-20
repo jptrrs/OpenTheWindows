@@ -1,22 +1,22 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <SimpleOpenWindow.label>Fenêtre rustique</SimpleOpenWindow.label>
-  <SimpleOpenWindow.description>Les fenêtres simples peuvent ventiler et éclairer lorsqu'elles sont ouvertes. Même si elle est fermée, elle ne peut pas bien isoler. Ouvrez-vous sur l'extérieur.</SimpleOpenWindow.description>
+  <SimpleOpenWindow.label>fenêtre rustique</SimpleOpenWindow.label>
+  <SimpleOpenWindow.description>Un simple volet qui laisse entrer la lumière et l'air quand il est ouvert. Même fermé, il isole mal. Vue sur l'extérieur comprise.</SimpleOpenWindow.description>
 
-  <OpenWindow.label>Fenêtre</OpenWindow.label>
-  <OpenWindow.description>Équipé de volets en verre, la ventilation et l'éclairage peuvent être réglés séparément. Ouvrez-vous sur l'extérieur.</OpenWindow.description>
+  <OpenWindow.label>fenêtre</OpenWindow.label>
+  <OpenWindow.description>Une fenêtre avec une vitre et un volet. La lumière et l'air se règlent séparément. Vue sur l'extérieur comprise.</OpenWindow.description>
 
-  <LargeOpenWindow.label>Grande fenêtre</LargeOpenWindow.label>
-  <LargeOpenWindow.description>Les stores à grande échelle équipés de verre peuvent fournir beaucoup de ventilation et de lumière, et le champ de vision est également très large.</LargeOpenWindow.description>
+  <LargeOpenWindow.label>grande fenêtre</LargeOpenWindow.label>
+  <LargeOpenWindow.description>Une grande fenêtre vitrée avec un volet, qui laisse entrer beaucoup de lumière, d'air et de paysage.</LargeOpenWindow.description>
 
-  <HugeOpenWindow.label>Immense fenêtre</HugeOpenWindow.label>
-  <HugeOpenWindow.description>Une immense fenêtre, équipée de pare-soleil rotatifs, permet un volume de lumière massif.</HugeOpenWindow.description>
+  <HugeOpenWindow.label>baie vitrée</HugeOpenWindow.label>
+  <HugeOpenWindow.description>Une immense et haute fenêtre, équipée de brise-soleil orientables. Laisse entrer un très grand volume de lumière.</HugeOpenWindow.description>
 
-  <ReinforcedOpenWindow.label>Fenêtre renforcée</ReinforcedOpenWindow.label>
-  <ReinforcedOpenWindow.description>Équipé de volets de verre trempé, la ventilation et l'éclairage peuvent être réglés séparément.</ReinforcedOpenWindow.description>
+  <ReinforcedOpenWindow.label>fenêtre renforcée</ReinforcedOpenWindow.label>
+  <ReinforcedOpenWindow.description>Une petite fenêtre renforcée avec une vitre et un volet. La lumière et l'air se règlent séparément.</ReinforcedOpenWindow.description>
 
-  <LargeReinforcedOpenWindow.label>Grande fenêtre renforcée</LargeReinforcedOpenWindow.label>
-  <LargeReinforcedOpenWindow.description>Les volets à grande échelle équipés de verre trempé peuvent fournir beaucoup de ventilation et de lumière, et le champ de vision est également très large.</LargeReinforcedOpenWindow.description>
+  <LargeReinforcedOpenWindow.label>grande fenêtre renforcée</LargeReinforcedOpenWindow.label>
+  <LargeReinforcedOpenWindow.description>Une grande fenêtre renforcée qui laisse entrer beaucoup de lumière, d'air et de paysage.</LargeReinforcedOpenWindow.description>
 
 </LanguageData>
